@@ -59,5 +59,5 @@ A Spring Cloud microservices e-commerce system with service discovery (Eureka), 
 ---
 
 <p align="center">
-  📫 Reach me via <a href="linkedin.com/in/meizi-yang-921ba42b4/">LinkedIn</a> or maggie917777@gmail.com
+  📫 Reach me via <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a> or maggie917777@gmail.com
 </p>
