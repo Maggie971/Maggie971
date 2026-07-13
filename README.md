@@ -51,6 +51,10 @@ A decentralized NFT marketplace supporting wallet-based login (MetaMask), ERC-11
 A high-concurrency forum backend with email-activated registration, role-based access control, and site-wide analytics. Uses Redis for session/like/follow state, Kafka for asynchronous notifications and search indexing, and Elasticsearch with IK Analyzer for full-text search, backed by a Caffeine + Redis multi-level cache.
 `Spring Boot` `Redis` `Kafka` `Elasticsearch` `Spring Security`
 
+### 🤖 [On-Device AI Demos](https://github.com/Maggie971/on-device-ai-demos)
+Two small personal projects exploring on-device LLM techniques: exporting and quantizing a language model to ONNX for faster CPU inference, and fine-tuning a LoRA adapter on a toy interaction-log dataset to demonstrate lightweight personalization without full retraining.
+`Python` `ONNX Runtime` `PyTorch` `LoRA` `Hugging Face`
+
 ### 🛒 Online Shop — Microservices Example
 *(hosted on a secondary account — link to be updated)*
 A Spring Cloud microservices e-commerce system with service discovery (Eureka), an API gateway, circuit breaking (Resilience4J), distributed tracing (Micrometer + Zipkin), distributed locking (Redisson), and asynchronous messaging via RabbitMQ, including a request/reply RPC pattern.
@@ -59,5 +63,5 @@ A Spring Cloud microservices e-commerce system with service discovery (Eureka), 
 ---
 
 <p align="center">
-  📫 Reach me via <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a> or maggie917777@gmail.com
+  📫 Reach me via <a href="https://www.linkedin.com/in/meizi-yang-921ba42b4/">LinkedIn</a> or maggie917777@gmail.com
 </p>
